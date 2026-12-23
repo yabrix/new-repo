@@ -2,7 +2,7 @@
 
 This repository contains our group project for the Introduction to Software Engineering course.
 
-## Yeabsira Esayas t
+## Yeabsira Esayas - Contributor - Id:Ets1724/18
 
 | No. | Name | ID |
 |---|---|---|
@@ -31,4 +31,4 @@ The project uses Git and GitHub for version control, collaboration, code review,
 - Git
 - GitHub
 - Visual Studio Code
-- Markdown
+- Markdowns
