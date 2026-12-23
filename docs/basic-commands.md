@@ -37,6 +37,7 @@ The following commands demonstrate how to create a repository, track a file, sav
 - git commit: records the staged changes.
 - git remote add origin: connects the local repository to a GitHub repository.
 - git push -u origin main: uploads the commits to the remote `main` branch and sets its upstream tracking relationship.
+ -git log --oneline: displays previous commits and helps developers track project changes.
 
  4. Conclusion
 
