@@ -23,3 +23,8 @@ git pull origin main
 - [About remote repositories](https://docs.github.com/en/get-started/git-basics/about-remote-repositories)
 - [Getting changes from a remote repository](https://docs.github.com/en/get-started/using-git/getting-changes-from-a-remote-repository)
 - [Pushing commits to a remote repository](https://docs.github.com/en/get-started/using-git/pushing-commits-to-a-remote-repository)
+Check which remote repository `origin` points to:
+
+```bash
+git remote -v
+```
