@@ -21,7 +21,6 @@ Git is a free and open-source version control system used to track changes in fi
  13. `git pull`:Downloads and integrates changes from a remote repository into the current branch. 
  14. `git push`:Uploads local commits to a remote repository.
  15. `git remote -v`:Displays the remote repositories connected to the local repository.
- 3. Example of a Basic Git Workflow
 
 The following commands demonstrate how to create a repository, track a file, save changes, and upload them to GitHub.
 
@@ -42,3 +41,10 @@ The following commands demonstrate how to create a repository, track a file, sav
  4. Conclusion
 
 Git is an essential tool for version control and software development. Commands such as `git init`, `git add`, `git commit`, `git status`, `git pull`, and `git push` help users manage files, track changes, and collaborate effectively. Understanding these basic commands provides a strong foundation for using Git and GitHub in academic and professional projects.
+
+# Best Practices when using Git
+  - Write clear and meaningful commit messages.
+  - Check the project status before committing changes.
+  - Commit changes regularly to save your progress.
+  - Use branches to work on different features.
+  - Pull the latest changes before starting new work.
