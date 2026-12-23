@@ -1,10 +1,10 @@
 # Basic Git Commands
 
-1. Introduction
+  Introduction
 
 Git is a free and open-source version control system used to track changes in files and manage software development projects. It allows developers to save different versions of their work, collaborate with others, and return to previous versions when necessary. Git commands are used through a terminal or command-line interface to create repositories, manage files, record changes, and share projects with platforms such as GitHub.
 
-2. Basic Git Commands 
+  Basic Git Commands 
 
  1. `git --version:Checks the installed version of Git.
  2. `git config`:Configures the user's name and email address for Git commits.
@@ -39,7 +39,7 @@ The following commands demonstrate how to create a repository, track a file, sav
 - git push -u origin main: uploads the commits to the remote `main` branch and sets its upstream tracking relationship.
  -git log --oneline: displays previous commits and helps developers track project changes.
 
- 4. Conclusion
+  Conclusion
 
 Git is an essential tool for version control and software development. Commands such as `git init`, `git add`, `git commit`, `git status`, `git pull`, and `git push` help users manage files, track changes, and collaborate effectively. Understanding these basic commands provides a strong foundation for using Git and GitHub in academic and professional projects.
 
@@ -50,6 +50,6 @@ Git is an essential tool for version control and software development. Commands 
   - Use branches to work on different features.
   - Pull the latest changes before starting new work.
 
-##Contributor Information
+## Contributor Information
   - Name:Yeabsira Esayas
   - Student ID: Ets 1724/18
