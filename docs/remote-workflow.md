@@ -1,30 +1,27 @@
-# Remote Workflow
+# Software Certification and Licensing
 
-A remote repository is a version of a project hosted on the internet or a network. Git lets you connect local work to a remote repository so you can share changes with others. The remote named `origin` usually points to the repository you cloned.
+Software certification is a formal process that checks whether a software product meets defined technical, quality, security, or industry requirements. A certification can give customers evidence that a product has been assessed against a recognized standard.
 
-Use `git push` to send commits from your local branch to GitHub. Use `git pull` to bring changes from a remote branch into your current local branch. In team projects, contributors push their feature branches and open pull requests so teammates can review the changes before merging them into `main`.
+Licensing describes the legal terms that control how software may be used, copied, changed, and distributed. A proprietary license usually limits access to the source code and restricts copying or modification. Open source licenses allow users to inspect or modify source code, while still setting conditions for use and redistribution.
+
+Before using software, developers and organizations should read its license, follow attribution and redistribution requirements, and check whether third-party components have compatible licenses. Certification and licensing help users understand a product’s quality claims and the permissions attached to the software.
 
 ## Example commands
 
-Push this branch to GitHub and set it as the upstream branch:
+Show license files and related metadata in the current project:
 
 ```bash
-git push -u origin feature/remote-workflow
+ls
 ```
 
-Get changes from the remote `main` branch:
+Search project files for license notices (Git Bash):
 
 ```bash
-git pull origin main
+grep -R -n -i "license" . --exclude-dir=.git
 ```
 
 ## Sources
 
-- [About remote repositories](https://docs.github.com/en/get-started/git-basics/about-remote-repositories)
-- [Getting changes from a remote repository](https://docs.github.com/en/get-started/using-git/getting-changes-from-a-remote-repository)
-- [Pushing commits to a remote repository](https://docs.github.com/en/get-started/using-git/pushing-commits-to-a-remote-repository)
-Check which remote repository `origin` points to:
-
-```bash
-git remote -v
-```
+- [Open Source Initiative: Open Source Definition](https://opensource.org/osd)
+- [GNU: Various Licenses and Comments about Them](https://www.gnu.org/licenses/license-list.html)
+- [GitHub Docs: Licensing a repository](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
