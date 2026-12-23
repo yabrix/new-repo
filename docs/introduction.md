@@ -40,3 +40,13 @@ Software engineering has evolved from simple programming into a professional dis
 
 - **Banking systems:** Software engineering helps develop secure systems for managing accounts and financial transactions.
 - **Healthcare systems:** It supports reliable applications for managing patient records and hospital services.
+
+## 6. How Evolution Changed Professional Practice
+
+The evolution of software engineering changed how software professionals work:
+
+- **Planning:** Developers now define requirements and project goals before development.
+- **Teamwork:** Software projects increasingly involve collaboration among different professionals.
+- **Testing:** Systematic testing helps identify errors and improve reliability.
+- **Maintenance:** Software is continuously updated to fix problems and meet changing needs.
+- **Professional ethics:** Developers must consider security, privacy, safety, and the impact of software on society.
