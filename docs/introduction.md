@@ -50,3 +50,8 @@ The evolution of software engineering changed how software professionals work:
 - **Testing:** Systematic testing helps identify errors and improve reliability.
 - **Maintenance:** Software is continuously updated to fix problems and meet changing needs.
 - **Professional ethics:** Developers must consider security, privacy, safety, and the impact of software on society.
+
+---
+
+**Contributor:** Yabsira Mulachew  
+**Student ID:** ETS 1702/18
