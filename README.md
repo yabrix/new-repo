@@ -2,7 +2,6 @@
 
 This repository contains our group project for the Introduction to Software Engineering course.
 
-## Yeabsira Esayas - Contributor - Id:Ets1724/18
 ## Meet the Team
 
 | No. | Name | ID |
