@@ -2,7 +2,7 @@
 
 This repository contains our group project for the Introduction to Software Engineering course.
 
-## Team Members
+## Meet the Team
 
 | No. | Name | ID |
 |---|---|---|
