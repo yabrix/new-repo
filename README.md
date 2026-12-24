@@ -3,6 +3,7 @@
 This repository contains our group project for the Introduction to Software Engineering course.
 
 ## Yeabsira Esayas - Contributor - Id:Ets1724/18
+## Meet the Team
 
 | No. | Name | ID |
 |---|---|---|
@@ -27,7 +28,6 @@ The purpose of this project is to explore important concepts in software enginee
 The project uses Git and GitHub for version control, collaboration, code review, and project management.
 
 ## Tools Used
-
 - Git
 - GitHub
 - Visual Studio Code
